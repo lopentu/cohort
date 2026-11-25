@@ -31,5 +31,5 @@
     "rollback": "docs/hosting.md#rollback",
     "handoff": "docs/hosting.md"
   },
-  "dashboard": {"mode": "none", "reason": "Discovery draft; no accepted hosted service or dashboard declaration yet."}
+  "dashboard": {"mode": "declared", "reason": "Existing owner-authorized hosted instance; credentialless anonymous API availability check on the fleet dashboard. Production handoff remains in discovery."}
 }
