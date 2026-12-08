@@ -32,13 +32,15 @@ uv run python scripts/setup_ui_auth.py
 指定已經準備好的語料與段落向量，再啟動：
 
 ```sh
-export LOCAL_CORPUS_ROOT=/home/richard/github/cohort/data/radich/corpus/T-stripped
-export EVIDENCE_EMBEDDINGS_PATH=/home/richard/corpora/embeddings/mitra-qwen35-embedder.npz
+# 把 <...> 換成你自己的路徑。實驗室共用的 Radich 語料在
+# /mnt/nas/projects/resources/radich-taisho-corpus/（唯讀）。
+export LOCAL_CORPUS_ROOT=<你的 T-stripped 資料夾>
+export EVIDENCE_EMBEDDINGS_PATH=<你的 mitra-qwen35-embedder.npz>
 
 uv run python scripts/serve_ui.py \
   --db /home/richard/github/cohort/data/pnc-30min/rehearsal.sqlite \
   --log /home/richard/github/cohort/data/pnc-30min/rehearsal.jsonl \
-  --radich /home/richard/github/cohort/data/radich \
+  --radich <你的 radich 資料夾> \
   --corpus --allow-writes --allow-runs --no-budget \
   --host 127.0.0.1 --port 18766
 ```
